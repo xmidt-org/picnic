@@ -1,7 +1,10 @@
 # picnic
 
-[![Build Status](https://github.com/xmidt-org/picnic/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/picnic/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/picnic/branch/main/graph/badge.svg?token=tWY4sd44iI)](https://codecov.io/gh/xmidt-org/picnic/tree/main)
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/picnic](https://github.com/rdkcentral/picnic).
+> Please open issues and pull requests there.
+
 [![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/picnic)](https://goreportcard.com/report/github.com/xmidt-org/picnic)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/picnic/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/picnic.svg)](https://github.com/xmidt-org/picnic/releases)
